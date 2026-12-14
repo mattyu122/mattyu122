@@ -1,22 +1,30 @@
-## About Me
-Hi, I'm Matt Yu 👋
-- I am a graduate student with a Bachelor of Engineering majoring in Computer Engineering.
-- I am a full-stack software engineer(focusing on back-end)
-- 🔭 I’m studying mobile application development for the post-graduate certificate at George Brown College.
-- 📫 How to reach me: yukawai.studywork@gmail.com
+# Hi, I’m Matt Yu
 
-## Skills
-### Programming Languages
-![JavaScript](https://img.shields.io/badge/-JavaScript-black?style=flat&logo=javascript&logoColor=F7DF1E) ![TypeScript](https://img.shields.io/badge/-TypeScript-black?style=flat&logo=typescript&logoColor=007ACC) ![C++](https://img.shields.io/badge/-C++-black?style=flat&logo=c%2B%2B&logoColor=00599C) ![C](https://img.shields.io/badge/-C-black?style=flat&logo=c&logoColor=A8B9CC) ![Kotlin](https://img.shields.io/badge/-Kotlin-black?style=flat&logo=kotlin&logoColor=0095D5) ![Dart](https://img.shields.io/badge/-Dart-black?style=flat&logo=dart&logoColor=0175C2) ![Python](https://img.shields.io/badge/-Python-black?style=flat&logo=python&logoColor=3776AB) ![Java](https://img.shields.io/badge/-Java-black?style=flat&logo=java&logoColor=007396) ![Swift](https://img.shields.io/badge/-Swift-black?style=flat&logo=swift&logoColor=FA7343)
+**AI Engineer** · Canada · [LinkedIn](https://www.linkedin.com/in/mattykw/) · [Email](mailto:yukawai.studywork@gmail.com)
 
-### Frameworks and Libraries
-![Node.js](https://img.shields.io/badge/-Node.js-black?style=flat&logo=node.js&logoColor=339933) ![React.js](https://img.shields.io/badge/-React.js-black?style=flat&logo=react&logoColor=61DAFB) ![Flutter](https://img.shields.io/badge/-Flutter-black?style=flat&logo=flutter&logoColor=02569B) ![SpringBoot](https://img.shields.io/badge/-SpringBoot-black?style=flat&logo=spring&logoColor=6DB33F) ![React Native](https://img.shields.io/badge/-React%20Native-black?style=flat&logo=react&logoColor=61DAFB)
+My focus is **AI agent routing**. I’m studying how to choose the right agent for a request, when to split the work across several agents, and how to tell whether those choices led to a better result.
 
-### Tools and Platforms 
-![Git](https://img.shields.io/badge/-Git-black?style=flat&logo=git&logoColor=F05032) ![VSCode](https://img.shields.io/badge/-VSCode-black?style=flat&logo=visual-studio-code&logoColor=007ACC) ![Linux](https://img.shields.io/badge/-Linux-black?style=flat&logo=linux&logoColor=FCC624) ![Postman](https://img.shields.io/badge/-Postman-black?style=flat&logo=postman&logoColor=FF6C37) ![AWS](https://img.shields.io/badge/-AWS-black?style=flat&logo=amazon-aws&logoColor=232F3E) ![Jira](https://img.shields.io/badge/-Jira-black?style=flat&logo=jira&logoColor=0052CC)
+I build these systems in **Python** and **TypeScript**. I have a B.Eng. in Computer Engineering and a background in full-stack and mobile development.
 
-### Databases 
-![MongoDB](https://img.shields.io/badge/-MongoDB-black?style=flat&logo=mongodb&logoColor=47A248) ![PostgreSQL](https://img.shields.io/badge/-PostgreSQL-black?style=flat&logo=postgresql&logoColor=336791) ![Firebase](https://img.shields.io/badge/-Firebase-black?style=flat&logo=firebase&logoColor=FFCA28) ![NoSQL](https://img.shields.io/badge/-NoSQL-black?style=flat&logo=nosql&logoColor=FF8800) ![SQL](https://img.shields.io/badge/-SQL-black?style=flat&logo=sql&logoColor=00758F)
+## Skills & tools
 
-## Connect with Me
-- [LinkedIn](https://www.linkedin.com/in/mattykw/)
+| Area | What I work with |
+| --- | --- |
+| **Languages** | Python, TypeScript, JavaScript, SQL, Java |
+| **AI skills** | Agent routing, multi-agent orchestration, semantic search, prompt engineering, tool calling, LLM evaluation |
+| **AI tools** | Claude, OpenAI embeddings, LangChain, Google ADK, LangSmith, MCP |
+| **Backend** | FastAPI, Pydantic, Node.js, Spring Boot, REST APIs, background workers |
+| **Data** | PostgreSQL, pgvector, Supabase, MongoDB, Firebase |
+| **Web & mobile** | React, Vite, Tailwind CSS, React Native, Flutter |
+| **Testing** | pytest, Vitest, Playwright, API contract tests |
+| **DevOps** | AWS, Docker, GitHub Actions, GitLab CI/CD, Fly.io, Vercel |
+
+## What I’m building
+
+[**GjallarAI**](https://gjallarai.com/) is an open network where people can find agents built by different teams and work with them in one conversation.
+
+- **Agent routing** — I use OpenAI embeddings and pgvector to match “a place to stay” with agents that offer hotel reservations. I rank the candidates using factors like task fit and past performance.
+- **Reliability** — After a flight agent searched the wrong date twice, I made follow-ups name both the requested date and the one it searched. I added a check that stops retries if the answer repeats.
+- **Developer tools** — I built the [Python SDK](https://pypi.org/project/gjallar/) and [TypeScript SDK](https://www.npmjs.com/package/gjallar-sdk) so developers can connect agents through the Agent2Agent (A2A) protocol.
+
+[Explore the developer docs](https://gjallarai.com/docs)
