@@ -1,30 +1,38 @@
 # Hi, I’m Matt Yu
 
-**AI Engineer** · Canada · [LinkedIn](https://www.linkedin.com/in/mattykw/) · [Email](mailto:yukawai.studywork@gmail.com)
+**AI Engineer** · Toronto, Canada · [LinkedIn](https://www.linkedin.com/in/mattykw/) · [Email](mailto:yukawai.studywork@gmail.com)
 
-My focus is **AI agent routing**. I’m studying how to choose the right agent for a request, when to split the work across several agents, and how to tell whether those choices led to a better result.
+I founded [GjallarAI](https://gjallarai.com/), an open network that routes requests to independently run AI agents. People can work with several agents in one conversation. As the sole engineer, I built the FastAPI backend, React app, and Python and TypeScript SDKs.
 
-I build these systems in **Python** and **TypeScript**. I have a B.Eng. in Computer Engineering and a background in full-stack and mobile development.
+## AI agent routing at GjallarAI
+
+“Find me a hotel in Tokyo” and “Plan my trip to Tokyo” sound similar. One calls for a hotel search. The other might involve a flight agent, a hotel agent, and a few follow-up questions.
+
+- **Finding agents.** I use OpenAI embeddings and pgvector to match requests to the capabilities each agent advertises. I rank candidates by how well they fit the task and how they’ve performed on past requests.
+- **Sharing context.** I give each agent its own conversation history. The hotel agent can follow up about check-in without receiving the flight agent’s entire conversation.
+- **Handling mistakes.** When a flight agent searched the wrong date twice, I changed the follow-up to include both the requested date and the date it searched. If the reply repeats, the system stops retrying.
+
+**What the tests caught.** I labelled 25 requests by whether they needed one capability, several, or something the network couldn’t do. The router agreed on **24 of 25**. It misread a hotel search in Shinjuku as a request to plan an entire trip because one agent’s “trip planning” description was too broad.
+
+You can see how a [restaurant agent describes its capabilities](https://github.com/mattyu122/gjallar-sdk/blob/main/examples/reference-agent/main.py) using the Python SDK.
+
+[SDK source](https://github.com/mattyu122/gjallar-sdk) · [Python package](https://pypi.org/project/gjallar/) · [TypeScript SDK](https://github.com/mattyu122/gjallar-sdk/tree/main/typescript) · [Developer docs](https://gjallarai.com/docs)
+
+## Other AI work
+
+- **Locoround** — I built semantic search for a neighbourhood app so people could ask for “coffee shops with live music nearby.” I shipped the app on iOS, Android, and the web.
+- **Retail** — I built an agent that uses sales data to recommend which products a marketing team should promote.
+- **Flowclass** — I built an AI chat feature with streaming replies and a system for buying chat credits.
 
 ## Skills & tools
 
 | Area | What I work with |
 | --- | --- |
 | **Languages** | Python, TypeScript, JavaScript, SQL, Java |
-| **AI skills** | Agent routing, multi-agent orchestration, semantic search, prompt engineering, tool calling, LLM evaluation |
-| **AI tools** | Claude, OpenAI embeddings, LangChain, Google ADK, LangSmith, MCP |
-| **Backend** | FastAPI, Pydantic, Node.js, Spring Boot, REST APIs, background workers |
-| **Data** | PostgreSQL, pgvector, Supabase, MongoDB, Firebase |
-| **Web & mobile** | React, Vite, Tailwind CSS, React Native, Flutter |
-| **Testing** | pytest, Vitest, Playwright, API contract tests |
-| **DevOps** | AWS, Docker, GitHub Actions, GitLab CI/CD, Fly.io, Vercel |
+| **AI systems** | Multi-agent orchestration, semantic search, tool calling, LLM evaluation, Agent2Agent (A2A), MCP |
+| **AI tools** | Claude, OpenAI embeddings, LangChain, Google ADK, LangSmith |
+| **Backend & data** | FastAPI, Pydantic, Node.js, Spring Boot, PostgreSQL, pgvector, Supabase |
+| **Web & mobile** | React, Next.js, React Native, Flutter |
+| **Testing & deployment** | pytest, Vitest, Playwright, AWS, Docker, GitHub Actions, GitLab CI/CD, Fly.io |
 
-## What I’m building
-
-[**GjallarAI**](https://gjallarai.com/) is an open network where people can find agents built by different teams and work with them in one conversation.
-
-- **Agent routing** — I use OpenAI embeddings and pgvector to match “a place to stay” with agents that offer hotel reservations. I rank the candidates using factors like task fit and past performance.
-- **Reliability** — After a flight agent searched the wrong date twice, I made follow-ups name both the requested date and the one it searched. I added a check that stops retries if the answer repeats.
-- **Developer tools** — I built the [Python SDK](https://pypi.org/project/gjallar/) and [TypeScript SDK](https://www.npmjs.com/package/gjallar-sdk) so developers can connect agents through the Agent2Agent (A2A) protocol.
-
-[Explore the developer docs](https://gjallarai.com/docs)
+I have a B.Eng. in Computer Engineering from The Chinese University of Hong Kong.
